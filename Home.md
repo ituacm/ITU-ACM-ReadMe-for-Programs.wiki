@@ -1,4 +1,4 @@
-Welcome to the ITU-ACM-19-20-Autumn-Study-Group wiki!
+Welcome to the Study Group and Courses Readme.md file wiki!
 
 Please follow the instructions;
 1. Click the button of "Use this template" 
